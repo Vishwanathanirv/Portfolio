@@ -1,6 +1,6 @@
 # Vishwanathan R (Vishwanathan Rajagopal)
 
-> Developer from Tamil Nadu, India, who builds web products end to end for the love of it. Red Hat Certified System Administrator (RHCSA), author of a published research paper, strong interest in security. Plays chess as coralctrl.
+> Developer from Chennai, India, who builds security tools and web products end to end for the love of it. Red Hat Certified System Administrator (RHCSA), author of IEEE research papers. Plays chess as coralctrl.
 
 - Website: https://vishwanathan.dev/
 - Email: mail@vishwanathan.dev
@@ -8,8 +8,20 @@
 - Work: Associate Product Engineer at Neemberry (Oct 2026 – present); Software Engineering Intern at Rainberry Inc., formerly BitTorrent (Oct – Dec 2024)
 - Education: B.Tech, Information Technology, Sri Krishna College of Engineering and Technology, Coimbatore (2022 – 2026)
 - Core skills: Java, SQL, JavaScript, TypeScript, Next.js, React, Node.js, MedusaJS, PostgreSQL, Docker, Linux (RHEL)
+- Security skills: LLM security (prompt-injection defence), intrusion detection, secure configuration, Linux hardening
+
+## Projects
+- Airlock, LLM firewall: cut prompt-injection false positives from 23.2% to 2.8% on 33,852 held-out prompts. https://llm-firewall-liard.vercel.app
+- PacketEye, network intrusion detection in the browser: caught 32 of 32 attacks with 0 false alerts. https://packeteye.vercel.app
+- Redline, config security auditor: 95.2% precision, 90.9% recall on public benchmarks. https://redline-config-auditor.vercel.app
+- Lamplight, home-network security scanner that runs entirely on your computer. https://home-network-guardian.vercel.app
+- Rehearse, AI mock interviews: 9 ms p50 answers, on-device voice analytics. https://ai-mock-interviews-v2-gules.vercel.app
+- FraudLens, fraud-operations workbench. https://online-payment-fraud-detection-ruby.vercel.app
+- MedVault, encrypted records sealed inside medical scans. https://medvault-five-pi.vercel.app
 - Certifications: RHCSA (Red Hat Certified System Administrator); currently preparing for CCNA and RHCE
 - Research: "AI-Based Mock Interview Platform", published in the Proceedings of ICRCET-2026 (IFERP Academy, Bangalore, April 2026, ISBN 978-81-981425-2-8) and, as an abstract, in the Proceedings of ICA6NT 2026 (Velammal Institute of Technology, Chennai, March 2026, p. 29, ISBN 978-81-985448-5-8). DOI: 10.5281/zenodo.24214718 (https://doi.org/10.5281/zenodo.24214718)
+- More research: "Access-Aware Reversible Watermarking of Medical Images with Learned Prediction and Encrypted Provenance" (IEEE ICIPCN, Jan 2027, accepted); "Fixed Generations or Fixed Budgets? How the Evaluation Protocol Changes the Verdict on Surrogate-Assisted Differential Evolution for Few-Pixel Attacks" (IEEE ICDSG, Nov 2026, accepted and presented); "Beyond Accuracy: Data Scale, Shortcut Features, and Drift in Gradient-Boosted Payment Fraud Detection" (IEEE, under review)
+- Service: Reviewer, Technical Program Committee, IEEE CSNT 2027
 
 ## Profiles
 - GitHub: https://github.com/Vishwanathanirv
