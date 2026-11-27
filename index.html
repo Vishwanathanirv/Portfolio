@@ -278,43 +278,49 @@ img{max-width:100%}
         <h3>Airlock · LLM Firewall</h3>
         <p>Sits in front of any AI chatbot and stops prompt-injection attacks: it unmasks hidden text, redacts personal data and catches secrets leaking out in replies.</p>
         <p class="how"><b>How it's built:</b> an OpenAI-compatible proxy that scores every prompt with rules plus a classifier. Retrained on real public attack data, it cut false alarms from 23.2% to 2.8% across 33,852 held-out prompts.</p>
-        <div class="pfoot"><div class="stack">TypeScript · Fastify · React</div><span class="lk"><a class="gh" href="https://llm-firewall-liard.vercel.app" target="_blank" rel="noopener">Live</a><a class="gh" href="https://github.com/Vishwanathanirv/llm-firewall" target="_blank" rel="noopener">GitHub</a></span></div>
+        <div class="pfoot"><div class="stack">TypeScript · Fastify · React</div><span class="lk"><a class="gh" href="https://llm-firewall-liard.vercel.app" target="_blank" rel="noopener">Live</a><a class="gh" href="https://github.com/Vishwanathanirv/airlock" target="_blank" rel="noopener">GitHub</a></span></div>
       </article>
       <article class="prow" id="p-packeteye">
         <h3>PacketEye · Intrusion Detection</h3>
         <p>A network intrusion detector that runs entirely in the browser and spots attacks as the traffic flows in.</p>
         <p class="how"><b>How it's built:</b> behavioural detectors, Suricata-style rules, JA4 TLS fingerprints and an isolation forest in Web Workers, at about 240,000 packets a second per core. It caught 32 of 32 attacks across 8 types with zero false alerts.</p>
-        <div class="pfoot"><div class="stack">TypeScript · Web Workers</div><span class="lk"><a class="gh" href="https://packeteye.vercel.app" target="_blank" rel="noopener">Live</a><a class="gh" href="https://github.com/Vishwanathanirv/Real-time-Intrusion-Detection-System-main" target="_blank" rel="noopener">GitHub</a></span></div>
+        <div class="pfoot"><div class="stack">TypeScript · Web Workers</div><span class="lk"><a class="gh" href="https://packeteye.vercel.app" target="_blank" rel="noopener">Live</a><a class="gh" href="https://github.com/Vishwanathanirv/packeteye" target="_blank" rel="noopener">GitHub</a></span></div>
       </article>
       <article class="prow" id="p-redline">
         <h3>Redline · Config Auditor</h3>
         <p>Finds security mistakes in Dockerfile, Compose, Kubernetes, nginx and sshd configs, and fixes most of them in one click.</p>
         <p class="how"><b>How it's built:</b> 60 rules (37 auto-fixable) shipped as a web app, CLI, GitHub Action and API, scoring 95.2% precision and 90.9% recall on held-out public benchmarks.</p>
-        <div class="pfoot"><div class="stack">TypeScript · Fastify · React</div><span class="lk"><a class="gh" href="https://redline-config-auditor.vercel.app" target="_blank" rel="noopener">Live</a><a class="gh" href="https://github.com/Vishwanathanirv/config-auditor" target="_blank" rel="noopener">GitHub</a></span></div>
+        <div class="pfoot"><div class="stack">TypeScript · Fastify · React</div><span class="lk"><a class="gh" href="https://redline-config-auditor.vercel.app" target="_blank" rel="noopener">Live</a><a class="gh" href="https://github.com/Vishwanathanirv/redline" target="_blank" rel="noopener">GitHub</a></span></div>
       </article>
       <article class="prow" id="p-lamplight">
         <h3>Lamplight · Home Network Scanner</h3>
-        <p>Shows every device on your Wi-Fi as a little universe, and says which ones are unsafe and how to fix them.</p>
+        <p>Shows every device on your Wi-Fi on a floor plan, and says which ones are unsafe and how to fix them.</p>
         <p class="how"><b>How it's built:</b> one dependency-free Node.js file that names devices six ways, proves risks with safe checks (open camera streams, anonymous FTP, SMBv1) and serves its own app from your computer, so none of your data leaves it.</p>
-        <div class="pfoot"><div class="stack">Node.js · TypeScript · React</div><span class="lk"><a class="gh" href="https://home-network-guardian.vercel.app" target="_blank" rel="noopener">Live</a><a class="gh" href="https://github.com/Vishwanathanirv/home-network-guardian" target="_blank" rel="noopener">GitHub</a></span></div>
+        <div class="pfoot"><div class="stack">Node.js · TypeScript · React</div><span class="lk"><a class="gh" href="https://home-network-guardian.vercel.app" target="_blank" rel="noopener">Live</a><a class="gh" href="https://github.com/Vishwanathanirv/lamplight" target="_blank" rel="noopener">GitHub</a></span></div>
       </article>
       <article class="prow" id="p-mock">
         <h3>Rehearse · AI Mock Interviews</h3>
         <p>A hands-free voice interviewer that listens, knows when you've finished speaking and grades your answers. The rebuilt version of my published research.</p>
         <p class="how"><b>How it's built:</b> answers come back in 9 ms (p50), and pitch and pace are analysed in the browser, so no audio leaves your device.</p>
-        <div class="pfoot"><div class="stack">Next.js · TypeScript · PostgreSQL · Gemini</div><span class="lk"><a class="gh" href="https://ai-mock-interviews-v2-gules.vercel.app" target="_blank" rel="noopener">Live</a><a class="gh" href="https://github.com/Vishwanathanirv/ai-mock-interviews-v2" target="_blank" rel="noopener">GitHub</a></span></div>
+        <div class="pfoot"><div class="stack">Next.js · TypeScript · PostgreSQL · Gemini</div><span class="lk"><a class="gh" href="https://ai-mock-interviews-v2-gules.vercel.app" target="_blank" rel="noopener">Live</a><a class="gh" href="https://github.com/Vishwanathanirv/rehearse" target="_blank" rel="noopener">GitHub</a></span></div>
       </article>
       <article class="prow" id="p-fraud">
         <h3>FraudLens · Fraud Operations</h3>
         <p>Drop in scored payments and see where to set the block and review lines, how many analysts you need, and what every choice costs.</p>
         <p class="how"><b>How it's built:</b> runs entirely in the browser on 56,962 real card payments, with a staffing queue simulation, TreeSHAP explanations and drift checks. Your file never leaves the page.</p>
-        <div class="pfoot"><div class="stack">TypeScript · Web Workers</div><span class="lk"><a class="gh" href="https://online-payment-fraud-detection-ruby.vercel.app" target="_blank" rel="noopener">Live</a><a class="gh" href="https://github.com/Vishwanathanirv/Online-payment-fraud-detection" target="_blank" rel="noopener">GitHub</a></span></div>
+        <div class="pfoot"><div class="stack">TypeScript · Web Workers</div><span class="lk"><a class="gh" href="https://online-payment-fraud-detection-ruby.vercel.app" target="_blank" rel="noopener">Live</a><a class="gh" href="https://github.com/Vishwanathanirv/fraudlens" target="_blank" rel="noopener">GitHub</a></span></div>
       </article>
       <article class="prow" id="p-med">
         <h3>MedVault · Medical Records</h3>
         <p>Seals each patient's encrypted record inside their own scan, and gives the scan back bit for bit when the record is taken out.</p>
         <p class="how"><b>How it's built:</b> AES-256-GCM per record, reversible watermarking written from scratch, time-limited loans to doctors, and a signed Merkle-tree access log checked in the browser.</p>
-        <div class="pfoot"><div class="stack">TypeScript · Web Crypto</div><span class="lk"><a class="gh" href="https://medvault-five-pi.vercel.app" target="_blank" rel="noopener">Live</a><a class="gh" href="https://github.com/Vishwanathanirv/Privacy-Preserving-Medical-Records-Storage" target="_blank" rel="noopener">GitHub</a></span></div>
+        <div class="pfoot"><div class="stack">TypeScript · Web Crypto</div><span class="lk"><a class="gh" href="https://medvault-five-pi.vercel.app" target="_blank" rel="noopener">Live</a><a class="gh" href="https://github.com/Vishwanathanirv/medvault" target="_blank" rel="noopener">GitHub</a></span></div>
+      </article>
+      <article class="prow" id="p-game">
+        <h3>Tide-Weaver · Browser Game</h3>
+        <p>A free game where you surf endless twilight waves as a light spirit. Every dive, ring and landing plays a note, so each run composes its own song.</p>
+        <p class="how"><b>How it's built:</b> no dependencies and no asset files: Canvas drawing, procedural Web Audio, deterministic physics that replays exactly, 143 tests. Built for fun.</p>
+        <div class="pfoot"><div class="stack">TypeScript · Canvas · Web Audio</div><span class="lk"><a class="gh" href="https://tide-weaver.vishwanathanirv.workers.dev/" target="_blank" rel="noopener">Live</a><a class="gh" href="https://github.com/Vishwanathanirv/tide-weaver" target="_blank" rel="noopener">GitHub</a></span></div>
       </article>
     </div>
   </section>
